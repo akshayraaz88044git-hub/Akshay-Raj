@@ -1,0 +1,6 @@
+{
+  "name": "Community Issue Impact Dashboard",
+  "description": "An AI-powered dashboard that analyzes community issue data, providing statistics, resolution rates, regional insights, monthly trends, and recommendations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
